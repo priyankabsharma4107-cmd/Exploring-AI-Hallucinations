@@ -1,10 +1,10 @@
-# References
+# Research References
 
-The following research papers and official resources will be used to understand AI hallucinations, their causes, detection methods and the reliability of Generative AI systems.
+The following research papers and official resources have been selected to understand AI hallucinations, their causes, detection methods and the reliability of Generative AI systems.
 
 ## 1. Survey of Hallucination in Natural Language Generation (2023)
 
-**Authors:** Ziwei Ji, Nayeon Lee, Rita Frieske, et al.
+**Authors:** Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Andrea Madotto and Pascale Fung.
 
 **Published in:** ACM Computing Surveys, Volume 55, Issue 12.
 
@@ -12,7 +12,7 @@ The following research papers and official resources will be used to understand 
 
 **Why I selected it:**
 
-This survey provides an overview of hallucinations in Natural Language Generation. It can help me understand different types of hallucinations and the challenges associated with them.
+This survey provides an overview of hallucinations in Natural Language Generation. It can help me understand different types of hallucinations, evaluation methods and challenges in reducing them.
 
 **Reading status:** To be reviewed.
 
@@ -26,7 +26,7 @@ This survey provides an overview of hallucinations in Natural Language Generatio
 
 **Why I selected it:**
 
-This research explores semantic entropy as a method for identifying certain unreliable AI-generated answers. It will help me understand how researchers approach hallucination detection.
+This research explores semantic entropy as a method for estimating uncertainty and detecting certain types of unreliable AI-generated answers. It will help me understand how researchers approach hallucination detection.
 
 **Reading status:** To be reviewed.
 
@@ -36,13 +36,13 @@ This research explores semantic entropy as a method for identifying certain unre
 
 **Published by:** National Institute of Standards and Technology (NIST).
 
-**Report:** NIST AI 600-1.
+**Report Number:** NIST AI 600-1.
 
 **DOI:** https://doi.org/10.6028/NIST.AI.600-1
 
 **Why I selected it:**
 
-This official resource discusses risks associated with Generative AI and approaches to managing them. It will help me explore AI reliability and trustworthiness.
+This official resource discusses risks associated with Generative AI and approaches to managing them. It will help me explore AI reliability, trustworthiness and responsible use.
 
 **Reading status:** To be reviewed.
 
@@ -50,4 +50,6 @@ This official resource discusses risks associated with Generative AI and approac
 
 ## Note
 
-These sources are selected for an initial literature-based exploration. Their findings will be studied and summarized in my own words as the research progresses.
+These sources have been selected for an initial literature-based exploration. Their findings will be studied and summarised in my own words as the research progresses.
+
+The reading and review of these sources is still in progress.
